@@ -6,7 +6,8 @@
     { "source": "/sweat440", "destination": "/sweat440.html" },
     { "source": "/eudemonia", "destination": "/eudemonia.html" },
     { "source": "/primal-presence", "destination": "/primal-presence.html" },
-    { "source": "/exhale", "destination": "/exhale.html" }
+    { "source": "/exhale", "destination": "/exhale.html" },
+    { "source": "/connect", "destination": "/connect.html" }
   ],
   "redirects": [
     { "source": "/writing.html", "destination": "/offerings.html", "permanent": true }

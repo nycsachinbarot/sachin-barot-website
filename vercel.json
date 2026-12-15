@@ -1,24 +1,73 @@
 {
   "rewrites": [
-    { "source": "/meditate", "destination": "/spacebetween.html" },
-    { "source": "/meditate.html", "destination": "/spacebetween.html" },
-    { "source": "/spacebetween", "destination": "/spacebetween.html" },
-    { "source": "/sweat440", "destination": "/sweat440.html" },
-    { "source": "/eudemonia", "destination": "/eudemonia.html" },
-    { "source": "/primal-presence", "destination": "/primal-presence.html" },
-    { "source": "/exhale", "destination": "/exhale.html" },
-    { "source": "/connect", "destination": "/connect.html" }
+    {
+      "source": "/sweat440",
+      "destination": "/sweat440.html"
+    },
+    {
+      "source": "/eudemonia",
+      "destination": "/eudemonia.html"
+    },
+    {
+      "source": "/primal-presence",
+      "destination": "/primal-presence.html"
+    },
+    {
+      "source": "/exhale",
+      "destination": "/exhale.html"
+    },
+    {
+      "source": "/connect",
+      "destination": "/connect.html"
+    },
+    {
+      "source": "/inner-work",
+      "destination": "/inner-work.html"
+    }
   ],
   "redirects": [
-    { "source": "/writing.html", "destination": "/offerings.html", "permanent": true }
+    {
+      "source": "/writing.html",
+      "destination": "/offerings.html",
+      "permanent": true
+    },
+    {
+      "source": "/meditate",
+      "destination": "/inner-work",
+      "permanent": false
+    },
+    {
+      "source": "/meditate.html",
+      "destination": "/inner-work",
+      "permanent": false
+    },
+    {
+      "source": "/spacebetween",
+      "destination": "/inner-work",
+      "permanent": false
+    },
+    {
+      "source": "/spacebetween.html",
+      "destination": "/inner-work",
+      "permanent": false
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        }
       ]
     }
   ]

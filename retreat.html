@@ -139,8 +139,12 @@
     /* Testimonials + IG */
     #rt-voices .testimonial { background: var(--bg-alt); }
     #rt-voices .testimonial:hover { background: var(--bg-card); }
-    .rt-ig { margin: 2.6rem auto 0; max-width: 420px; }
-    .rt-ig .instagram-media { margin: 0 auto !important; }
+    .rt-ig { margin: 2.6rem auto 0; display: flex; gap: 14px; align-items: flex-start; overflow-x: auto; scroll-snap-type: x proximity; overflow-anchor: none; -webkit-overflow-scrolling: touch; padding-bottom: 12px; }
+    .rt-ig .instagram-media { margin: 0 !important; flex: 0 0 290px; width: 290px !important; min-width: 280px !important; scroll-snap-align: start; }
+    @media (min-width: 960px) {
+      .rt-ig { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; overflow: visible; padding-bottom: 0; }
+      .rt-ig .instagram-media { width: 100% !important; }
+    }
 
     /* About */
     .rt-about-photo { border-radius: 4px; overflow: hidden; aspect-ratio: 3 / 4; max-width: 460px; }
@@ -432,6 +436,12 @@
       <div class="rt-ig">
         <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dfu7LF5AfhR/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;margin:0 auto;max-width:420px;min-width:280px;width:100%;">
           <a href="https://www.instagram.com/reel/Dfu7LF5AfhR/" target="_blank" rel="noopener noreferrer">Watch this testimonial on Instagram</a>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhREtA0gtay/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;margin:0 auto;max-width:420px;min-width:280px;width:100%;">
+          <a href="https://www.instagram.com/p/DhREtA0gtay/" target="_blank" rel="noopener noreferrer">Watch this testimonial on Instagram</a>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg8bZA6ANMT/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;margin:0 auto;max-width:420px;min-width:280px;width:100%;">
+          <a href="https://www.instagram.com/p/Dg8bZA6ANMT/" target="_blank" rel="noopener noreferrer">Watch this testimonial on Instagram</a>
         </blockquote>
       </div>
     </div>

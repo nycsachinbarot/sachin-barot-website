@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Small-Group Retreats for Founders and Leaders | Journey into the Heart</title>
-  <meta name="description" content="Small-circle retreats blending parts work, meditation, movement and nature. Next cohort: Montana, late March 2027. Also Puerto Rico, Alumina Tulum and India. By application." />
+  <meta name="description" content="Small-circle retreats blending parts work, meditation, movement and nature. Next cohort: Alumina Tulum, March 2027. Then Montana in June, plus Puerto Rico and India. By application." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <meta property="og:title" content="Journey into the Heart Retreats" />
-  <meta property="og:description" content="Time to reboot, recalibrate and reconnect. Next cohort: Montana, late March 2027." />
+  <meta property="og:description" content="Time to reboot, recalibrate and reconnect. Next cohort: Alumina Tulum, March 2027." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.sachinbarot.com/retreat.html" />
   <meta property="og:image" content="https://www.sachinbarot.com/images/og-retreats.jpg" />
@@ -69,7 +69,7 @@
     /* Next cohort spotlight */
     .rt-spot { display: grid; gap: 0; border: 1px solid var(--border-mid); background: var(--bg-card); overflow: hidden; border-radius: 4px; }
     .rt-spot-media { position: relative; aspect-ratio: 4 / 5; }
-    .rt-spot-media img { width: 100%; height: 100%; object-fit: cover; }
+    .rt-spot-media img, .rt-spot-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .rt-badge {
       position: absolute; top: 18px; left: 18px; background: var(--accent); color: #0c0b09;
       font-size: 0.66rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.45rem 0.9rem; border-radius: 2px;
@@ -80,7 +80,7 @@
     .rt-spot-body p { color: rgba(240,235,227,0.75); line-height: 1.85; margin-bottom: 1rem; }
     @media (min-width: 900px) {
       .rt-spot { grid-template-columns: 1.05fr 1fr; }
-      .rt-spot-media { aspect-ratio: auto; min-height: 560px; }
+      .rt-spot-media { aspect-ratio: auto; min-height: 640px; }
       .rt-spot-body { padding: 3.4rem 3.2rem; align-self: center; }
     }
     .rt-also-head { margin: 3.6rem 0 1.4rem; }
@@ -219,24 +219,24 @@
       <div class="rt-btn-row">
         <a href="#apply" class="btn btn-primary btn-large">Request your invitation</a>
       </div>
-      <a href="#montana" class="rt-scroll">Next cohort: Montana, late March 2027 ↓</a>
+      <a href="#tulum" class="rt-scroll">Next cohort: Alumina Tulum, March 2027 ↓</a>
     </div>
   </header>
 
   <!-- ─── NEXT COHORT ─────────────────────────────────────── -->
-  <section class="rt-section" id="montana">
+  <section class="rt-section" id="tulum">
     <div class="rt-wrap">
       <div class="rt-center"><span class="rt-label">Next cohort</span></div>
       <article class="rt-spot">
         <div class="rt-spot-media">
-          <img src="images/montana-4.jpg" alt="A trail through alpine meadows toward a mountain peak in Montana" loading="lazy" />
+          <video muted loop playsinline autoplay preload="metadata" poster="ghar/assets/tulum-poster.jpg" aria-label="The beach, yoga space and sunlit pools at Alumina Tulum"><source src="ghar/assets/tulum.mp4" type="video/mp4" /></video>
           <span class="rt-badge">Now accepting applications</span>
         </div>
         <div class="rt-spot-body">
-          <p class="rt-when">Late March 2027 &nbsp;·&nbsp; Montana &nbsp;·&nbsp; By application</p>
-          <h3>The Thaw: Coming Back to Life</h3>
-          <p>Four days in Montana to reboot, recalibrate and reconnect.</p>
-          <p>Late March is when Montana starts to wake up. Snowmelt fills the rivers, the light stays a little longer each evening, and the first green pushes through. Fireside circles, shared meals, time outside as the land comes back to life.</p>
+          <p class="rt-when">March 2027 &nbsp;·&nbsp; Alumina Tulum, Mexico &nbsp;·&nbsp; By application</p>
+          <h3>First Light: Coming Back to Life</h3>
+          <p>Four days in Tulum to reboot, recalibrate and reconnect.</p>
+          <p>Alumina is a new wellness resort where sunlight moves across earthen walls and quiet pools. Jungle stillness, close to the Caribbean coast. Honest circles, shared meals, and room to slow down and feel like yourself again.</p>
           <div class="rt-btn-row" style="justify-content:flex-start">
             <a href="#apply" class="btn btn-primary btn-large">Request your invitation</a>
             <a href="#details" class="btn btn-ghost btn-large">The details</a>
@@ -247,12 +247,12 @@
       <div class="rt-center rt-also-head"><span class="rt-label">Where else we gather</span></div>
       <div class="rt-gatherings">
         <a class="rt-gather" href="#apply">
-          <img src="images/puertorico-1.jpg" alt="A wooden lookout over green hills in Puerto Rico" loading="lazy" />
-          <div class="rt-gather-txt"><b>Puerto Rico</b><span>Ongoing, as cohorts come together</span></div>
+          <img src="images/montana-4.jpg" alt="A trail through alpine meadows toward a mountain peak in Montana" loading="lazy" />
+          <div class="rt-gather-txt"><b>Montana</b><span>June 2027</span></div>
         </a>
         <a class="rt-gather" href="#apply">
-          <video muted loop playsinline autoplay preload="metadata" poster="ghar/assets/tulum-poster.jpg" aria-label="Sunlight on earthen walls and pools at Alumina Tulum"><source src="ghar/assets/tulum.mp4" type="video/mp4" /></video>
-          <div class="rt-gather-txt"><b>Alumina Tulum</b><span>Ongoing</span></div>
+          <img src="images/puertorico-1.jpg" alt="A wooden lookout over green hills in Puerto Rico" loading="lazy" />
+          <div class="rt-gather-txt"><b>Puerto Rico</b><span>Ongoing, as cohorts come together</span></div>
         </a>
         <a class="rt-gather" href="#apply">
           <img src="images/rt-india.jpg" alt="A palace courtyard in India" loading="lazy" />
@@ -456,10 +456,10 @@
   <section class="rt-section" id="details">
     <div class="rt-wrap rt-narrow rt-center">
       <span class="rt-label">The details</span>
-      <h2 class="rt-h2">Montana, <em>late March 2027</em></h2>
+      <h2 class="rt-h2">Alumina Tulum, <em>March 2027</em></h2>
       <dl class="rt-details">
-        <div><dt>When</dt><dd>Late March 2027. Exact dates shared with accepted guests.</dd></div>
-        <div><dt>Where</dt><dd>Montana</dd></div>
+        <div><dt>When</dt><dd>March 2027. Exact dates shared with accepted guests.</dd></div>
+        <div><dt>Where</dt><dd>Alumina Tulum, Mexico</dd></div>
         <div><dt>Format</dt><dd>4 days</dd></div>
         <div><dt>Group</dt><dd>A small circle</dd></div>
         <div><dt>Aftercare</dt><dd>Four weeks of REST™ Integration</dd></div>
@@ -530,9 +530,9 @@
           <label for="retreat-interest">Which retreat are you applying for?</label>
           <select id="retreat-interest" name="retreat-interest">
             <option value="">Select a retreat…</option>
-            <option value="montana-2027">Journey into the Heart: Montana, late March 2027</option>
+            <option value="alumina-tulum-march-2027">Journey into the Heart: Alumina Tulum, March 2027</option>
+            <option value="montana-june-2027">Journey into the Heart: Montana, June 2027</option>
             <option value="puerto-rico">Journey into the Heart: Puerto Rico, ongoing</option>
-            <option value="alumina-tulum">Journey into the Heart: Alumina Tulum, ongoing</option>
             <option value="india-2027">Journey into the Heart: India, Fall 2027</option>
           </select>
         </div>
